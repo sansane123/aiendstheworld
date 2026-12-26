@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Ends the World?</title>
+<meta name="claude:search" content="A one-page website on AI security, asking whether AI could end the world. It covers threats, defenses and a personal safety checklist, plus a defense guide for ARTEX and similar AI hacking tools and a domain sale enquiry, in a dark design with gold accents.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07080d;--card:#10121b;--line:#2a2b36;--gold:#d9b56c;--text:#ece8df;--mute:#a5a2a0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:300 17px/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.1}
+h2{font-size:clamp(34px,5vw,54px);margin-bottom:16px}
+h3{font-size:28px;color:var(--gold);margin-bottom:8px}
+a{color:var(--gold)}
+.wrap{max-width:1040px;margin:auto;padding:90px 24px}
+.kicker{color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:12px;margin-bottom:14px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+nav{position:absolute;top:0;width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:22px 28px;z-index:2;font-size:14px}
+nav b{font:700 22px 'Cormorant Garamond',serif;color:var(--gold)}
+nav a{color:var(--text);text-decoration:none;margin-left:20px}
+header{position:relative;min-height:100vh;display:grid;place-items:center;text-align:center;padding:110px 24px 60px;overflow:hidden;background:radial-gradient(ellipse at 50% 115%,#4a3418 0,#17121a 38%,#07080d 70%)}
+.orb{position:absolute;width:min(130vw,1100px);aspect-ratio:1;border-radius:50%;bottom:calc(min(130vw,1100px) * -.78);border-top:1px solid var(--gold);box-shadow:0 -20px 90px #d9b56c44,inset 0 30px 80px #d9b56c22;animation:glow 6s ease-in-out infinite alternate}
+@keyframes glow{to{box-shadow:0 -35px 140px #d9b56c77,inset 0 40px 100px #d9b56c33}}
+header>div{position:relative}
+h1{font-size:clamp(56px,11vw,128px);font-weight:700}
+h1 em{display:block;color:var(--gold);font-weight:500}
+header p{max-width:560px;margin:22px auto 34px;color:var(--mute)}
+.btn{display:inline-block;border:1px solid var(--gold);border-radius:40px;padding:13px 32px;text-decoration:none}
+.btn:hover{background:var(--gold);color:var(--bg)}
+</style>
+<nav><b>AI Ends the World?</b><span><a href="#risks">Threats</a><a href="#artex">ARTEX</a><a href="#hope">Defenses</a><a href="#act">Protect yourself</a><a href="#buy">Buy domain</a></span></nav>
+<header><div class="orb"></div><div>
+<div class="kicker">AI security, in plain English</div>
+<h1>Will AI <em>end the world?</em></h1>
+<p>Nobody knows. But AI is already changing how attacks happen, and security is where we can act today.</p>
+<a class="btn" href="#risks">See the threats</a>
+</div></header>
+
+<style>
+blockquote{border-block:1px solid var(--line);text-align:center;padding:70px 24px;font:italic 500 clamp(26px,3.6vw,38px)/1.35 'Cormorant Garamond',serif}
+blockquote small{display:block;max-width:640px;margin:20px auto 0;font:300 14px/1.7 Inter,sans-serif;color:var(--mute)}
+</style>
+<blockquote>In 2023, leading AI scientists and company chiefs agreed: the risk of extinction from AI should be a global priority.
+<small>Signers included Geoffrey Hinton, Yoshua Bengio, Sam Altman, Demis Hassabis and Dario Amodei. <a href="https://safe.ai/work/statement-on-ai-risk">Read the statement</a></small></blockquote>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:40px}
+.card{background:linear-gradient(160deg,#171a26,var(--card));border:1px solid var(--line);border-radius:18px;padding:32px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:var(--gold)}
+.card p{color:var(--mute)}
+</style>
+<section class="wrap" id="risks">
+<div class="kicker">The threat landscape</div>
+<h2>Four threats to watch</h2>
+<div class="grid">
+<div class="card"><h3>Smarter phishing</h3><p>AI can write fluent, personal scam messages at huge scale.</p></div>
+<div class="card"><h3>Deepfake fraud</h3><p>Cloned voices and faces can pose as your boss, bank or family.</p></div>
+<div class="card"><h3>Faster hacking</h3><p>AI can help attackers find weak spots and write malicious code.</p></div>
+<div class="card"><h3>Hijacked AI</h3><p>Hidden instructions in a web page or email can trick an AI assistant into leaking data or taking harmful actions.</p></div>
+</div></section>
+
+<style>
+#hope{background:radial-gradient(ellipse at top,#14202a,transparent 65%)}
+</style>
+<style>
+#artex ol{list-style:none;counter-reset:n;margin-top:36px}
+#artex li{counter-increment:n;display:grid;grid-template-columns:64px 1fr;padding:20px 0;border-top:1px solid var(--line)}
+#artex li::before{content:counter(n,decimal-leading-zero);font:700 30px 'Cormorant Garamond',serif;color:var(--gold)}
+#artex .note{color:var(--mute);margin-top:24px;font-size:14px}
+</style>
+<section class="wrap" id="artex">
+<div class="kicker">Threat briefing · December 2026</div>
+<h2>Defend against ARTEX and friends</h2>
+<p>ARTEX is an AI agent framework built for security testing that attackers have turned on real targets. The FBI reports some intrusions reached privileged access in under three hours. CISA also names Cairn, PentAGI, HexStrike and Cyber Strike AI.</p>
+<ol>
+<li><div><b>Know what is exposed.</b> List every site, server and service reachable from the internet. Remove what you don't need and patch the rest first.</div></li>
+<li><div><b>Lock down sign-ins.</b> Require multi-factor authentication for everyone, phishing-resistant for admins. Block legacy sign-in methods and weak passwords.</div></li>
+<li><div><b>Filter web traffic.</b> Run a web application firewall in blocking mode, with rate limits and bot protection.</div></li>
+<li><div><b>Protect your APIs.</b> Check who is calling and what they may access, and limit request rates.</div></li>
+<li><div><b>Guard secrets.</b> Keep keys and passwords out of code, scan for leaks and replace anything exposed.</div></li>
+<li><div><b>Grant least privilege.</b> Give accounts and services only the access they need, only while they need it.</div></li>
+<li><div><b>Contain the server.</b> Use endpoint protection, and restrict which outside addresses web servers can contact.</div></li>
+<li><div><b>Log and watch.</b> Keep sign-in, web and firewall logs. Plant decoy credentials that raise an alarm when used.</div></li>
+<li><div><b>Respond fast.</b> Automate containment where you can and rehearse your incident plan.</div></li>
+</ol>
+<p class="note">No list guarantees safety. Full guidance: <a href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks">CISA alert</a> · <a href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/">Microsoft guide</a></p>
+</section>
+
+<section id="hope"><div class="wrap">
+<div class="kicker">How we fight back</div>
+<h2>Defense in layers</h2>
+<div class="grid">
+<div class="card"><h3>Test before trust</h3><p>Red teams attack AI systems on purpose to find flaws before criminals do.</p></div>
+<div class="card"><h3>Limit access</h3><p>Give AI tools only the data and permissions they need, and require human approval for risky steps.</p></div>
+<div class="card"><h3>AI on defense</h3><p>The same technology can help spot intrusions and find bugs so they get fixed.</p></div>
+</div></div></section>
+
+<style>
+#act{text-align:center}
+#act ul{list-style:none;max-width:620px;margin:30px auto 0}
+#act li{border-bottom:1px solid var(--line);padding:18px}
+footer{border-top:1px solid var(--line);text-align:center;padding:40px 24px;color:var(--mute);font-size:13px}
+</style>
+<section class="wrap" id="act">
+<div class="kicker">Your security checklist</div>
+<h2>Five habits that protect you</h2>
+<ul>
+<li><b>Turn on</b> two-step sign-in or passkeys.</li>
+<li><b>Use</b> a password manager and a different password everywhere.</li>
+<li><b>Verify</b> urgent money requests by calling a number you already know.</li>
+<li><b>Agree</b> on a family code word to catch cloned voices.</li>
+<li><b>Update</b> your phone, computer and apps promptly.</li>
+</ul></section>
+<style>
+#buy{margin:0 24px 80px;padding:64px 24px;text-align:center;border:1px solid var(--gold);border-radius:24px;background:linear-gradient(150deg,#2a2013,#10121b 60%)}
+#buy p{max-width:560px;margin:0 auto 28px;color:var(--mute)}
+</style>
+<section id="buy">
+<div class="kicker">Premium domain</div>
+<h2>aiendstheworld.com</h2>
+<p>A memorable name for an AI security company, research group, newsletter or documentary. Serious offers welcome.</p>
+<a class="btn" href="#buy" id="offer">Make an offer</a>
+</section>
+<footer>aiendstheworld.com · A question, not a prophecy.</footer>
+<script>
+document.getElementById('offer').addEventListener('click',function(e){
+e.preventDefault();
+location.href='mail'+'to:'+atob('c2Fuc2FuZTEyM0BnbWFpbC5jb20=')+'?subject=Offer%20for%20aiendstheworld.com';
+});
+</script>
+</body>
+</html>
