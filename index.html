@@ -24,6 +24,12 @@ a{color:var(--gold)}
 nav{position:absolute;top:0;width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:22px 28px;z-index:2;font-size:14px}
 nav b{font:700 22px Georgia,serif;color:var(--gold)}
 nav a{color:var(--text);text-decoration:none;margin-left:20px}
+@media (max-width:700px){
+nav{padding:16px 12px;gap:4px;justify-content:center}
+nav b{width:100%;text-align:center}
+nav span{display:flex;justify-content:space-between;width:100%;max-width:440px;white-space:nowrap;font-size:clamp(11px,3.3vw,14px)}
+nav a{margin:0;padding:10px 0}
+}
 header{position:relative;min-height:100vh;display:grid;place-items:center;text-align:center;padding:110px 24px 60px;overflow:hidden;background:radial-gradient(ellipse at 50% 115%,#4a3418 0,#17121a 38%,#07080d 70%)}
 .orb{position:absolute;width:min(130vw,1100px);aspect-ratio:1;border-radius:50%;bottom:calc(min(130vw,1100px) * -.78);border-top:1px solid var(--gold);box-shadow:0 -20px 90px #d9b56c44,inset 0 30px 80px #d9b56c22;animation:glow 6s ease-in-out infinite alternate}
 @keyframes glow{to{box-shadow:0 -35px 140px #d9b56c77,inset 0 40px 100px #d9b56c33}}
@@ -192,6 +198,7 @@ footer{border-top:1px solid var(--line);text-align:center;padding:40px 24px;colo
 #offer :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 #offer button{display:block;margin:24px auto 0;font:inherit;color:var(--gold);background:none;cursor:pointer}
 #offer button:hover{background:var(--gold);color:var(--bg)}
+@media (max-width:700px){#buy{margin:0 12px 60px;padding:48px 16px}#buy h2{font-size:clamp(20px,7.4vw,34px)}}
 #buy .note{margin:20px auto 0;font-size:14px}
 </style>
 <section id="buy">
